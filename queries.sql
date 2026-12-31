@@ -29,3 +29,19 @@ WHERE
       event_id = events.id
   )
 ORDER BY event_id ASC;
+
+-- Query 3
+SELECT
+  id AS event_id,
+  title,
+  available_seats,
+  price
+FROM
+  events
+WHERE
+  category = 'tech'
+  AND available_seats >= 1
+  AND date >= '2027-02-01 09:00:00+06'
+ORDER BY
+  date ASC,
+  event_id ASC;
