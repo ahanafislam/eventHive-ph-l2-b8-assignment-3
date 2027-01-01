@@ -81,7 +81,7 @@ Stores every ticket booking. It connects users and events.
 
 ----------
 
-## SQL Queries
+## queries.sql Explanation
 
 All four queries are in `queries.sql`, in order, and each one is labelled with a comment.
 
